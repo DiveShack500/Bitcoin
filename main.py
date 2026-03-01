@@ -16,8 +16,8 @@ import shap
 # ====================================
 # CONFIGURATION
 # ====================================
-BINANCE_API_KEY    = "KoEfbET2jeqe0julQ90QF76cU7UWpaRuj4lQrIW4fHwdxLPzuEyBzsUN2x3NWDYP"
-BINANCE_API_SECRET = "c666YKQPRrHTGReQcACIVzckCg9as4IGC8nDJzM79qQUkW23YTiTlgXANwOxEQH9"
+BINANCE_API_KEY    = "YOUR_BINANCE_KEY"
+BINANCE_API_SECRET = "YOUR_SECRET_KEY"
 
 WINDOW_SIZE      = 120
 FORECAST_HORIZON = 20
